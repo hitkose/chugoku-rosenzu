@@ -1,0 +1,5 @@
+<!-- ホーム画面アイコンの元データ（23区版の A「23」バッジと同じ作り）。文字は Zen Kaku Gothic New (900)。「中国」だけでは国名と紛らわしいので「地方」を2行目に小さく -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" fill="#151a16"/>
+<text x="256" y="240" text-anchor="middle" font-family="Zen Kaku Gothic New" font-weight="900" font-size="140" fill="#fff" letter-spacing="-2">中国</text>
+<text x="256" y="334" text-anchor="middle" font-family="Zen Kaku Gothic New" font-weight="900" font-size="80" fill="#fff" letter-spacing="0">地方</text>
+<g stroke-width="22" stroke-linecap="round"><path d="M136 394H196" stroke="#0072BC"/><path d="M226 394H286" stroke="#2E8B57"/><path d="M316 394H376" stroke="#E60012"/></g></svg>
